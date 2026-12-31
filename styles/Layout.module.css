@@ -1,0 +1,8 @@
+.pagina { min-height: 100vh; display: flex; flex-direction: column; }
+.header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 2rem; background: #0b5563; color: #fff; }
+.marca { font-size: 1.3rem; font-weight: 700; }
+.menu { display: flex; gap: 1.5rem; }
+.menu a { color: #fff; text-decoration: none; }
+.menu a:hover { text-decoration: underline; }
+.conteudo { flex: 1; width: 100%; max-width: 1000px; margin: 0 auto; padding: 2rem 1rem; }
+.footer { text-align: center; padding: 1rem; background: #12333a; color: #fff; }

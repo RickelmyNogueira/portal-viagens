@@ -1,0 +1,4 @@
+.card { background: #fff; border: 1px solid #d5e4e1; border-radius: 10px; overflow: hidden; }
+.imagem { display: block; width: 100%; height: auto; }
+.texto { padding: 1rem; }
+.texto h2 { font-size: 1.2rem; }

@@ -1,0 +1,5 @@
+.hero { padding: 4rem 0; max-width: 36rem; }
+.hero h1 { font-size: 2.5rem; line-height: 1.2; margin-bottom: 1rem; }
+.hero p { margin-bottom: 2rem; }
+.botao { display: inline-block; padding: 0.75rem 1.5rem; background: #f2b441; color: #12333a; border-radius: 6px; font-weight: 700; text-decoration: none; }
+.botao:hover { background: #e09f26; }

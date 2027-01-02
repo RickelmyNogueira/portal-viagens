@@ -1,0 +1,3 @@
+.card { background: #fff; border: 1px solid #cfdfe2; border-radius: 10px; overflow: hidden; }
+.imagem { display: block; width: 100%; height: auto; }
+.conteudo { padding: 1rem; }

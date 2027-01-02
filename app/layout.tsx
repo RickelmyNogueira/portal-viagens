@@ -3,8 +3,8 @@ import Layout from "@/components/Layout";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Rota Brasil",
-  description: "Portal de viagens pelo Brasil",
+  title: "Portal de Viagens",
+  description: "Conheça destinos turísticos do Brasil",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

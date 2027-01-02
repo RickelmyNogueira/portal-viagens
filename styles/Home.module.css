@@ -1,5 +1,4 @@
-.hero { padding: 4rem 0; max-width: 36rem; }
-.hero h1 { font-size: 2.5rem; line-height: 1.2; margin-bottom: 1rem; }
-.hero p { margin-bottom: 2rem; }
-.botao { display: inline-block; padding: 0.75rem 1.5rem; background: #f2b441; color: #12333a; border-radius: 6px; font-weight: 700; text-decoration: none; }
-.botao:hover { background: #e09f26; }
+.apresentacao { display: flex; flex-direction: column; align-items: flex-start; gap: 1.25rem; padding: 3rem 0; }
+.apresentacao h1 { font-size: 2.5rem; line-height: 1.15; max-width: 18ch; }
+.botao { background: #ffc857; color: #12343b; padding: 0.75rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: bold; }
+.botao:hover { background: #f5b82e; }

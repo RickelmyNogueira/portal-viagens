@@ -3,10 +3,10 @@ import styles from "@/styles/Home.module.css";
 
 export default function Home() {
   return (
-    <section className={styles.hero}>
-      <h1>Sua próxima viagem começa aqui</h1>
-      <p>Conheça destinos brasileiros, das dunas do Maranhão às serras do Sul.</p>
-      <Link className={styles.botao} href="/destinos">Ver destinos</Link>
+    <section className={styles.apresentacao}>
+      <h1>Escolha seu próximo destino no Brasil</h1>
+      <p>Do litoral à serra, reunimos lugares que valem a viagem.</p>
+      <Link href="/destinos" className={styles.botao}>Ver destinos</Link>
     </section>
   );
 }

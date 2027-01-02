@@ -1,6 +1,0 @@
-Como usar
-1. npx create-next-app@latest portal-viagens
-   (TypeScript: sim | Tailwind: não | src/: não | App Router: sim | alias @/*)
-2. Copie as pastas app, components, data, styles e public deste zip para dentro do projeto, substituindo os arquivos.
-3. Apague app/page.module.css, se existir.
-4. npm run dev e abra http://localhost:3000

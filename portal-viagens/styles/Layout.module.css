@@ -1,0 +1,8 @@
+.pagina { min-height: 100vh; display: flex; flex-direction: column; }
+.header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 1rem 2rem; background: #0b5563; color: #fff; }
+.logo { font-weight: bold; font-size: 1.25rem; }
+.nav { display: flex; gap: 1.5rem; }
+.nav a { color: #fff; text-decoration: none; }
+.nav a:hover, .nav a:focus-visible { text-decoration: underline; }
+.main { flex: 1; width: 100%; max-width: 1000px; margin: 0 auto; padding: 3rem 1.5rem; }
+.footer { text-align: center; padding: 1rem; background: #12343b; color: #fff; font-size: 0.9rem; }

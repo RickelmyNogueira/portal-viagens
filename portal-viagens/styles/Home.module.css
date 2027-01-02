@@ -1,0 +1,4 @@
+.apresentacao { display: flex; flex-direction: column; align-items: flex-start; gap: 1.25rem; padding: 3rem 0; }
+.apresentacao h1 { font-size: 2.5rem; line-height: 1.15; max-width: 18ch; }
+.botao { background: #ffc857; color: #12343b; padding: 0.75rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: bold; }
+.botao:hover { background: #f5b82e; }
